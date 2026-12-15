@@ -15,6 +15,7 @@
     "android/",
     "ios/",
     "react-native-cameraroll.podspec",
+    "Package.swift",
     "README.md"
   ],
   "scripts": {
@@ -170,5 +171,8 @@
   "repository": {
     "type": "git",
     "url": "https://github.com/react-native-cameraroll/react-native-cameraroll.git"
+  },
+  "swiftpmConfig": {
+    "name": "react-native-cameraroll"
   }
 }
