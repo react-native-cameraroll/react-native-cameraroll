@@ -20,6 +20,10 @@ or
 
 `$ yarn add @react-native-camera-roll/camera-roll`
 
+### Swift Package Manager (iOS)
+
+The package ships a `Package.swift`, so apps that use React Native's Swift Package Manager integration (tested on React Native 0.88.1) link it without CocoaPods.
+
 ## Linking
 Linking should be automatic since react-native version 0.60. Below are instructions if auto linking does not work.
 
